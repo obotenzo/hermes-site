@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hermes — Seu assistente inteligente</title>
+<style>
+  :root{
+    --bg:#0d1117;
+    --bg-soft:#161b22;
+    --card:#1c2330;
+    --accent:#3fb6ff;
+    --accent2:#7c5cff;
+    --text:#e6edf3;
+    --muted:#9aa7b5;
+    --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:linear-gradient(160deg,#0d1117 0%,#0f1622 60%,#121829 100%);
+    color:var(--text);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  header.hero{
+    text-align:center;
+    padding:80px 20px 60px;
+    background:radial-gradient(circle at 50% 0%,rgba(63,182,255,.18),transparent 60%);
+  }
+  .badge{
+    display:inline-block;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--accent);border:1px solid rgba(63,182,255,.4);
+    padding:6px 14px;border-radius:999px;margin-bottom:24px;
+  }
+  .logo{font-size:3.2rem;font-weight:800;letter-spacing:-.02em;margin-bottom:12px}
+  .logo span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.lead{font-size:1.25rem;color:var(--muted);max-width:600px;margin:0 auto}
+  section{padding:46px 0;border-top:1px solid rgba(255,255,255,.06)}
+  h2{font-size:1.7rem;margin-bottom:8px}
+  h2 .num{color:var(--accent);font-weight:800;margin-right:10px}
+  .sub{color:var(--muted);margin-bottom:28px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{
+    background:var(--card);border:1px solid rgba(255,255,255,.06);
+    border-radius:var(--radius);padding:22px;transition:transform .15s ease,border-color .15s ease;
+  }
+  .card:hover{transform:translateY(-4px);border-color:rgba(63,182,255,.4)}
+  .card .ico{font-size:1.8rem;margin-bottom:10px}
+  .card h3{font-size:1.1rem;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .example{
+    background:var(--bg-soft);border-left:3px solid var(--accent);
+    border-radius:10px;padding:14px 18px;margin-top:14px;color:var(--text);font-size:.95rem
+  }
+  .example b{color:var(--accent)}
+  .analogy{
+    background:linear-gradient(135deg,rgba(124,92,255,.12),rgba(63,182,255,.12));
+    border-radius:var(--radius);padding:28px;font-size:1.05rem
+  }
+  .faq{display:grid;gap:12px}
+  .faq details{background:var(--card);border-radius:12px;padding:14px 18px;border:1px solid rgba(255,255,255,.06)}
+  .faq summary{cursor:pointer;font-weight:600;list-style:none}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::before{content:"▸ ";color:var(--accent)}
+  .faq details[open] summary::before{content:"▾ "}
+  .faq p{color:var(--muted);margin-top:10px}
+  footer{text-align:center;padding:50px 20px;color:var(--muted);font-size:.9rem}
+  footer a{color:var(--accent);text-decoration:none}
+  .cta{text-align:center;padding:10px 0 0}
+  .cta a{
+    display:inline-block;background:linear-gradient(90deg,var(--accent),var(--accent2));
+    color:#06121f;font-weight:700;text-decoration:none;padding:14px 30px;border-radius:999px;
+    margin-top:10px
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">Assistente Inteligente</span>
+    <div class="logo">O que é o <span>Hermes</span>?</div>
+    <p class="lead">Imagine um ajudante que mora no seu computador, no celular ou na nuvem e faz tarefas pra você — ler e-mails, pesquisar na internet, criar arquivos, automatizar rotinas e muito mais.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="analogy">
+      💡 <b>Think simples:</b> o Hermes é como um "funcionário digital" que você comanda por mensagens. Você pede em linguagem normal (até de forma informal, como "oi, me ajuda com isso") e ele executa. Ele não é um robô que finge entender — ele realmente <b>faz</b> as coisas: abre programas, acessa sites, escreve código, manda e-mail.
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2><span class="num">1</span>O que ele pode fazer?</h2>
+    <p class="sub">Aqui estão os poderes do Hermes, explicados com exemplos do dia a dia:</p>
+    <div class="cards">
+      <div class="card">
+        <div class="ico">📧</div>
+        <h3>E-mails</h3>
+        <p>Lê, organiza e envia mensagens pelo seu e-mail. Você manda o recado e ele despacha.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🔎</div>
+        <h3>Pesquisas na web</h3>
+        <p>Busca informações, compara preços, resume notícias e traz o que você precisa saber.</p>
+      </div>
+      <div class="card">
+        <div class="ico">💻</div>
+        <h3>Código e arquivos</h3>
+        <p>Cria programas, edita documentos, organiza pastas e resolve tarefas técnicas.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🐙</div>
+        <h3>GitHub</h3>
+        <p>Gerencia projetos, cria repositórios, guarda código e colabora com outras pessoas.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🖼️</div>
+        <h3>Imagens</h3>
+        <p>Gera ilustrações e avatares a partir de uma descrição simples que você escrever.</p>
+      </div>
+      <div class="card">
+        <div class="ico">⏰</div>
+        <h3>Automação</h3>
+        <p>Agenda tarefas recorrentes: lembretes, relatórios diários, monitoramento de sites.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2><span class="num">2</span>Como funciona na prática?</h2>
+    <p class="sub">Você não precisa saber programar. Basta conversar.</p>
+    <div class="example">
+      <b>Você:</b> "Hermes, me diz o preço médio de um Nintendo Switch com jogo do Mario."<br>
+      <b>Hermes:</b> pesquisa na web, compara lojas e responde com uma tabela de preços.
+    </div>
+    <div class="example">
+      <b>Você:</b> "Lê meu e-mail e me avisa se tem algo importante."<br>
+      <b>Hermes:</b> abre sua caixa de entrada, lista os e-mails e resume os principais.
+    </div>
+    <div class="example">
+      <b>Você:</b> "Cria um site simples explicando o que é o Hermes."<br>
+      <b>Hermes:</b> escreve o código, salva o arquivo e entrega pronto pra abrir no navegador.
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2><span class="num">3</span>Por que as pessoas usam?</h2>
+    <p class="sub">Três motivos simples:</p>
+    <div class="cards">
+      <div class="card"><div class="ico">⚡</div><h3>Rapidez</h3><p>Faz em segundos o que levaria minutos ou horas manualmente.</p></div>
+      <div class="card"><div class="ico">🧩</div><h3>Versatilidade</h3><p>Um só assistente para e-mail, web, código, imagens e automação.</p></div>
+      <div class="card"><div class="ico">🔒</div><h3>Privacidade</h3><p>Opera no seu ambiente, com suas contas — sem expor senhas no chat.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2><span class="num">4</span>Perguntas comuns</h2>
+    <div class="faq">
+      <details>
+        <summary>Preciso saber programar?</summary>
+        <p>Não. Você conversa com o Hermes como se fosse uma pessoa. Ele cuida da parte técnica.</p>
+      </details>
+      <details>
+        <summary>Ele tem mente própria?</summary>
+        <p>Não. O Hermes faz o que você pede. Não age sozinho e não toma decisões por você.</p>
+      </details>
+      <details>
+        <summary>Minhas senhas ficam seguras?</summary>
+        <p>Sim. Credenciais são guardadas em arquivos protegidos no seu ambiente, nunca expostas nas conversas.</p>
+      </details>
+      <details>
+        <summary>Funciona no celular?</summary>
+        <p>Sim. Pode ser acessado por mensagem (Telegram, WhatsApp) ou onde ele estiver configurado.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap cta">
+    <h2>Pronto pra começar?</h2>
+    <p class="sub">É só chamar. Diga o que precisa e o Hermes executa.</p>
+    <a href="#">Fale com o Hermes</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Site demonstrativo • Criado pelo próprio Hermes como exemplo do que ele consegue fazer.<br>
+    Você pode editar este arquivo livremente.
+  </div>
+</footer>
+
+</body>
+</html>
