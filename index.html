@@ -36,7 +36,12 @@
   }
   .logo{font-size:3.2rem;font-weight:800;letter-spacing:-.02em;margin-bottom:12px}
   .logo span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .hero p.lead{font-size:1.25rem;color:var(--muted);max-width:600px;margin:0 auto}
+  .hero{
+    position:relative;overflow:hidden;
+    background-image:linear-gradient(rgba(13,17,23,.82),rgba(15,22,34,.92)),url('bg-hero.png');
+    background-size:cover;background-position:center;
+  }
+  .hero p.lead{font-size:1.45rem;line-height:1.8;color:#cdd9e5;max-width:720px;margin:0 auto}
   section{padding:46px 0;border-top:1px solid rgba(255,255,255,.06)}
   h2{font-size:1.7rem;margin-bottom:8px}
   h2 .num{color:var(--accent);font-weight:800;margin-right:10px}
@@ -82,7 +87,7 @@
   <div class="wrap">
     <span class="badge">Assistente Inteligente</span>
     <div class="logo">O que é o <span>Hermes</span>?</div>
-    <p class="lead">Imagine um ajudante que mora no seu computador, no celular ou na nuvem e faz tarefas pra você — ler e-mails, pesquisar na internet, criar arquivos, automatizar rotinas e muito mais.</p>
+    <p class="lead">Imagine um ajudante que mora no seu computador, no celular ou na nuvem — e que realmente <b>faz</b> as coisas por você. Ele lê e envia e-mails, pesquisa na internet, cria arquivos e programas, gerencia seus projetos no GitHub, gera imagens e automatiza as tarefas repetitivas do seu dia. Tudo isso conversando em linguagem simples, como se fosse uma pessoa do seu lado. Você pede, e o Hermes executa.</p>
   </div>
 </header>
 
